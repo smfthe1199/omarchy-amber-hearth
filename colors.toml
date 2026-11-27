@@ -1,0 +1,32 @@
+# Amber Hearth — warm lamplight, worn leather, olive and terracotta.
+mode = "dark"
+
+accent = "#d9a05b"
+selection = "#4a3b2b"
+muted = "#7d705f"
+
+background = "#1b1815"
+dark_background = "#151310"
+darker_background = "#100e0c"
+lighter_background = "#2b2620"
+
+foreground = "#e9ddc7"
+dark_foreground = "#9c8d78"
+light_foreground = "#d1c1a7"
+bright_foreground = "#f6ead4"
+
+red = "#c56f56"
+yellow = "#dfb36b"
+orange = "#d68c50"
+green = "#8f9f6b"
+cyan = "#82a39a"
+blue = "#8395a2"
+magenta = "#b6827d"
+brown = "#a07450"
+
+bright_red = "#e08a6c"
+bright_yellow = "#f2c77f"
+bright_green = "#a8b984"
+bright_cyan = "#9bbfb3"
+bright_blue = "#9bb0bd"
+bright_magenta = "#d19d96"
