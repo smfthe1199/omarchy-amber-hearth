@@ -52,3 +52,12 @@ derived from the first wallpaper.
 The theme configuration files in this repository are MIT licensed; see
 [`LICENSE`](LICENSE). The bundled photographs are not covered by that license
 and retain the Creative Commons licenses noted in their credits.
+
+## Disclaimer
+
+This theme, its documentation, and the release materials were AI-generated
+using **OpenCode CLI** with the **Big Pickle** model. The bundled wallpapers are
+third-party Creative Commons photographs, credited in
+[`backgrounds/CREDITS.md`](backgrounds/CREDITS.md); they were not AI-generated.
+The theme was assembled and applied on an Omarchy system, but is provided
+without warranty — refer to [`LICENSE`](LICENSE) for terms.
